@@ -8,7 +8,7 @@
 
 ## **1. Objectifs et Contexte**
 
-Cette analyse vise à mettre en œuvre des pratiques Agile dans notre projet, en réalisant une réflexion collective sur notre fonctionnement. L'objectif est de favoriser une amélioration continue, comme le stipule le principe AGILE-5 : *"Réaliser des analyses réflexives de la méthodologie de travail à des fins d'amélioration continue."*
+Cette analyse vise à mettre en œuvre des pratiques Agile dans notre projet, en réalisant une réflexion collective sur notre fonctionnement. L'objectif est de favoriser une amélioration continue, comme le stipule le principe AGILE: à des fins d'amélioration continue."*
 
 ---
 
