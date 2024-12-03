@@ -7,7 +7,7 @@ Le Professeur Farfelu est un créateur d'expériences ludiques et de jeux au des
 
 ## Présentation du projet
 
-Nous avons pour projet de créer un jeu de plateau numérique qui va vraiment sortir des sentiers battus. Le but est de proposer une expérience ludique où chaque geste du joueur amène à chaque fois des surprises, grâce à des mécanismes de jeu à la fois dynamiques. Le plateau pourrait changer en cours de partie, avec des cases aux effets variés et des règles qui peuvent évoluer à tout moment.
+Nous avons pour projet de créer un jeu de plateau numérique qui va vraiment sortir de l'ordinaire. Le but est de proposer une expérience ludique où chaque geste du joueur amène à chaque fois des surprises, grâce à des mécanismes de jeu spéciaux. Le plateau pourrait changer en cours de partie, avec des cases aux effets variés et divers autres épreuves qui peuvent changer le cours de la manche à tout moment.
 
 ## Objectifs
 
