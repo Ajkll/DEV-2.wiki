@@ -17,24 +17,15 @@ L'objectif principal est de créer un jeu qui fait sourire, surprend et amuse, t
 
 Le jeu s'adresse à tout type de public et amateurs de jeux de plateau. Ce jeu est conçu pour ceux qui aiment être surpris à chaque partie, et qui cherchent une expérience où l'imprévu est présent. Il conviendra aux joueurs qui trouvent que les jeux classiques manquent de suspens. 
 
-
-
-
-
-
-
-
-
-
 ## Demandes fonctionnelles
 
 Voici ce qu’on attend du jeu :
 
-1. Plateau aléatoire : À chaque nouvelle partie, le plateau sera généré aléatoirement, avec des cases qui apportent des surprises et des effets variés. Par exemple, certaines cases pourraient te faire échanger ton rôle avec l'ordinateur ou te demander de jouer avec une seule main.
+1. Plateau aléatoire : À chaque nouvelle partie, le plateau sera initialisé aléatoirement, avec des cases qui apportent des surprises et des effets variés. Par exemple, certaines cases pourraient te faire échanger ton rôle avec l'ordinateur.
 
 2. Règles imprévisibles : Les règles changeront à chaque tour, modifiant la façon de jouer. Le jeu pourrait par exemple exiger de lancer les dés d'une manière différente ou imposer des pénalités amusantes.
 
-3. Défis loufoques : Attendez-vous à des défis marrants, comme répondre à des questions absurdes ou réaliser des actions spéciales pour avancer.
+3. Défis loufoques : Attendez-vous à des défis, comme répondre à des questions absurdes ou réaliser des actions spéciales pour avancer  si vous tombez sur une case spéciale.
 
 4. Case mystère : Une case spéciale qui déclenche un événement inattendu, comme faire reculer les pions ou changer la map.
 
@@ -51,8 +42,6 @@ Pour le développement du jeu, voici les contraintes à respecter :
 3. Performances légères : Le jeu doit fonctionner sur des ordinateurs avec des ressources limitées, sans avoir besoin d'une machine puissante. Il sera optimisé pour être léger.
 
 4. Contrôles intuitifs : Les commandes devront être simples et accessibles avec un clavier et une souris classiques. Par exemple, utiliser les flèches pour se déplacer et la barre d'espace pour valider.
-
-
 
 ## MVP
 
