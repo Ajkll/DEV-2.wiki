@@ -27,7 +27,7 @@ Voici ce qu’on attend du jeu :
 
 3. Défis loufoques : Attendez-vous à des défis, comme répondre à des questions absurdes ou réaliser des actions spéciales pour avancer  si vous tombez sur une case spéciale.
 
-4. Case mystère : Une case spéciale qui déclenche un événement inattendu, comme faire reculer les pions ou changer la map.
+4. Case mystère : Une case spéciale qui déclenche un événement inattendu, comme faire reculer les pions.
 
 Chaque fonctionnalité sera simple à comprendre, mais suffisamment originale pour garantir une expérience unique à chaque partie.
 
