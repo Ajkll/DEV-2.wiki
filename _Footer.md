@@ -21,7 +21,7 @@ Le jeu s'adresse à tout type de public et amateurs de jeux de plateau. Ce jeu e
 
 Voici ce qu’on attend du jeu :
 
-1. Plateau aléatoire : À chaque nouvelle partie, le plateau sera initialisé aléatoirement, avec des cases qui apportent des surprises et des effets variés. Par exemple, certaines cases pourraient te faire échanger ton rôle avec l'ordinateur.
+1. Plateau aléatoire : À chaque nouvelle partie, le plateau sera initialisé aléatoirement, avec des cases qui apportent des surprises et des effets variés.
 
 2. Règles imprévisibles : Les règles changeront à chaque tour, modifiant la façon de jouer. Le jeu pourrait par exemple exiger de lancer les dés d'une manière différente ou imposer des pénalités amusantes.
 
