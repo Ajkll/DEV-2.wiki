@@ -1,5 +1,7 @@
 # Incrément fonctionnel
 
+Cet incrément a été fait sur base du code sans interface
+
 ## Liste des fonctionnalités implémentées
 
 ### Pion
