@@ -19,3 +19,4 @@ La class main permet d'exécuter le jeu plateau
 ------
  
 ## Présentation de l'évaluation
+https://www.youtube.com/watch?v=rdWAn5wldkk&ab_channel=Th%C3%A9oMertens
