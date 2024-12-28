@@ -15,5 +15,7 @@ La class affichage permet de gérer tous les affichages pour voir évoluer le je
 ### Main
 La class main permet d'exécuter le jeu plateau
 
+------
+------
  
 ## Présentation de l'évaluation
