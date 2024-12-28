@@ -12,7 +12,7 @@ La class plateau permet de gérer les différents cas spéciaux des cases et leu
 ### Jeu
 La class jeu contient la logique principale du plateau ou les pions avancent en fonction du dé, des déplacements, etc
 ### Changement de map
-La class changement de map permet de d'implémenter un mécanisme de changement de map et de remise à zéro des pions de la map si un pion tombe dessus
+La class changement de map permet de d'implémenter un mécanisme de changement de map et de remise à zéro des pions de la map si un pion tombe dessus. Amélioration a faire dans le cas d'un changement de map serait de soit mettre moins de case soit mettre aussi les cases mystères
 ### Affichage
 La class affichage permet de gérer tous les affichages pour voir évoluer le jeu
 ### Main
