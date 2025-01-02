@@ -22,3 +22,8 @@ La class main permet d'exécuter le jeu plateau
  
 ## Présentation de l'évaluation
 https://www.youtube.com/watch?v=rdWAn5wldkk&ab_channel=Th%C3%A9oMertens
+
+## Linter
+Lors de la validation du programme, j'ai utilisé PyLint sans changer sa configuration. Sa configuration ne respecte pas toutes les règles de la PEP8. 
+J'ai également changer des options dans mon IDE (PyCharm) pour avoir plus de 'warnings' si le code ne respecte pas certaines règles et bonnes pratiques.
+![image](https://github.com/user-attachments/assets/640966c1-36a2-41e2-bf92-e7897d0e87ff)
