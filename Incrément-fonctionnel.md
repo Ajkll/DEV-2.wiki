@@ -17,6 +17,9 @@ La class affichage permet de gérer tous les affichages pour voir évoluer le je
 ### Main
 La class main permet d'exécuter le jeu plateau
 
+Comme présent dans le cahier des charges, il y a les cases reculer la case changement de map qui réinitialise à zero la map et les cases questions
+
+
 ------
 ------
  
