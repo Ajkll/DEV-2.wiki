@@ -2,6 +2,7 @@
 
 Cet incrément a été fait sur base du code sans interface
 https://github.com/Ajkll/dev2_jeux_plateau_prod
+https://github.com/Ajkll/DEV-2/tree/main/projet%20sans%20interface
 
 ## Liste des fonctionnalités implémentées
 
