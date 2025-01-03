@@ -9,5 +9,5 @@ Mise en production  et démo :
 
 lien ver le github de test pour ne pas submerger ce dépôt:
 https://github.com/Ajkll/dev2_jeux_plateau_prod/actions
-comme ca vous pourrez y voir les différents artefactes (test coverage artefacts , flacke8 artefacts ,...)  
+comme ca vous pourrez y voir les différents artefactes (test coverage artefacts , flacke8 artefacts ,...)  (c'est un dépôt différents !)
 
