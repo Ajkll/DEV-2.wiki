@@ -14,4 +14,9 @@ comme ca vous pourrez y voir les différents artefactes (test coverage artefacts
 La version de production relative à ces vidéo ce trouve ici :
 https://github.com/Ajkll/DEV-2/tree/main/dev2-prod (dans le submode)
 
+Erratum : Dans la video je parle de boucle qui attend le ready state or ici ce n'est pas une boucle , c'est un appel asynchrone a une fonction!
+`await self.update_ready_state()`
+
+(La video contiens sans aucuns doutes d'autres erreurs)
+
 
